@@ -43,3 +43,5 @@ Stop an existing daemon before changing its environment. Draft preview is allowe
 - `examples/numpy_tutorials.py`, `tests/test_numpy_tutorials.py`: corrected numerical examples and regression checks.
 
 Larger in-article archival images remain a possible follow-up; all source originals are retained.
+
+The teleoperation article now includes both a two-link playground at `/demos/ik-2d/` and an SO-101 pose playground at `/demos/so101/`. Run the local server to use these routes.
