@@ -49,3 +49,5 @@ Larger in-article archival images remain a possible follow-up; all source origin
 The teleoperation article now includes both a two-link playground at `/demos/ik-2d/` and an SO-101 pose playground at `/demos/so101/`. Run the local server to use these routes.
 
 **The site has three content areas besides the work pages.** The Technical Journal (`/blog/`) lists only technical articles from `_blogs/`. News (`/news/`) reads one Markdown file per update from `_news/`, with `title`, `date`, `kind` (for example Hackathon, Graduation, Volunteering), `summary`, optional `location`, `image` and `links`, and `published: false` for drafts. Misc (`/misc/`) collects the poems from `_blogs/` (anything tagged `POETRY`), the books from `_mybooks/` and the Steam details in `src/data/misc.ts`.
+
+**Comments and analytics are optional hosted integrations.** GoatCounter collects pageviews and Giscus adds lazy-loaded comments to published articles and news. They need two public GitHub Actions repository variables, no new secrets.
